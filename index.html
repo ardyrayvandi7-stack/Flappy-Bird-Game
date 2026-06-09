@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora Wings</title>
+    <meta name="description" content="Fly through green crystal gates above a bright skyline in Aurora Wings, a beautiful 3D Flappy Bird browser game." />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <canvas id="game-canvas" aria-label="3D flappy bird game"></canvas>
+
+      <section class="hud" aria-live="polite">
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <span>Aurora Wings</span>
+        </div>
+
+        <div class="score-board">
+          <div>
+            <span class="label">Score</span>
+            <strong id="score">0</strong>
+          </div>
+          <div>
+            <span class="label">Best</span>
+            <strong id="best-score">0</strong>
+          </div>
+        </div>
+
+        <button id="sound-button" class="icon-button" type="button" aria-label="Toggle sound" title="Toggle sound">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M11 5 6.5 9H3v6h3.5L11 19V5Z"></path>
+            <path d="M15.5 8.5a5 5 0 0 1 0 7"></path>
+            <path d="M18.5 5.5a9 9 0 0 1 0 13"></path>
+          </svg>
+        </button>
+      </section>
+
+      <section id="overlay" class="overlay">
+        <div class="panel">
+          <p class="eyebrow">Luxury arcade flight</p>
+          <h1>Aurora Wings</h1>
+          <p class="status" id="status-text">Glide through crystal gates above a luminous skyline.</p>
+          <button id="start-button" type="button">
+            <span id="button-label">Start Flight</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m13 6 6 6-6 6"></path>
+            </svg>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="./game.js"></script>
+  </body>
+</html>
