@@ -1,5 +1,7 @@
 # 🌤️ Aurora Wings: Whimsical 3D Arcade Flight
 
+**🎮 Play Live:** [https://ardyrayvandi7-stack.github.io/Flappy-Bird-Game/](https://ardyrayvandi7-stack.github.io/Flappy-Bird-Game/)
+
 ![Aurora Wings Gameplay](screenshot.png)
 
 [![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
